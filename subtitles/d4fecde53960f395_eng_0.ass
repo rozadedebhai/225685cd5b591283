@@ -1,0 +1,282 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.44,0:00:10.48,Default,,0,0,0,,Why?
+Dialogue: 0,0:00:11.12,0:00:12.08,Default,,0,0,0,,Ali!
+Dialogue: 0,0:00:13.48,0:00:15.40,Default,,0,0,0,,Why are you\Nturning against us, Agent Rizwan?
+Dialogue: 0,0:00:19.40,0:00:20.24,Default,,0,0,0,,Enough!
+Dialogue: 0,0:00:31.44,0:00:32.72,Default,,0,0,0,,Ali!
+Dialogue: 0,0:00:42.40,0:00:45.04,Default,,0,0,0,,Wow! Override mode is so cool!
+Dialogue: 0,0:00:53.68,0:00:55.76,Default,,0,0,0,,I don’t have time for this.
+Dialogue: 0,0:01:02.32,0:01:04.00,Default,,0,0,0,,Hey, wait!
+Dialogue: 0,0:01:13.24,0:01:14.40,Default,,0,0,0,,Huh?
+Dialogue: 0,0:01:15.52,0:01:16.28,Default,,0,0,0,,Aha...
+Dialogue: 0,0:01:24.44,0:01:25.24,Default,,0,0,0,,Sorry...
+Dialogue: 0,0:01:25.32,0:01:28.56,Default,,0,0,0,,RO seems to be having\Na problem suddenly...
+Dialogue: 0,0:01:29.68,0:01:30.92,Default,,0,0,0,,Ali?
+Dialogue: 0,0:01:33.56,0:01:34.64,Default,,0,0,0,,Khai!
+Dialogue: 0,0:01:48.92,0:01:51.48,Default,,0,0,0,,Ali! Why did you hit Khai?
+Dialogue: 0,0:01:55.64,0:01:56.76,Default,,0,0,0,,Moon!
+Dialogue: 0,0:01:59.04,0:02:00.44,Default,,0,0,0,,Hiyaah!
+Dialogue: 0,0:02:17.08,0:02:17.96,Default,,0,0,0,,Comot!
+Dialogue: 0,0:02:31.80,0:02:33.76,Default,,0,0,0,,Ali... No!
+Dialogue: 0,0:02:40.20,0:02:42.12,Default,,0,0,0,,We have to go... now!
+Dialogue: 0,0:02:42.20,0:02:43.92,Default,,0,0,0,,Geetha, Geetha!
+Dialogue: 0,0:02:44.04,0:02:45.32,Default,,0,0,0,,Give me a boost!
+Dialogue: 0,0:03:06.28,0:03:08.28,Default,,0,0,0,,Ali... stop!
+Dialogue: 0,0:03:08.36,0:03:09.60,Default,,0,0,0,,Bakar!
+Dialogue: 0,0:03:10.12,0:03:11.20,Default,,0,0,0,,Here!
+Dialogue: 0,0:04:11.96,0:04:13.60,Default,,0,0,0,,Why are we here?
+Dialogue: 0,0:04:14.20,0:04:17.20,Default,,0,0,0,,Why? A MATA agent doesn’t\Nlike the Cyberaya slums?
+Dialogue: 0,0:04:17.28,0:04:18.60,Default,,0,0,0,,It can’t be here, can it?
+Dialogue: 0,0:04:18.80,0:04:21.28,Default,,0,0,0,,This is not the place\Nto meet him...
+Dialogue: 0,0:04:21.36,0:04:24.84,Default,,0,0,0,,I left an emergency communication\Ndevice here, in case--
+Dialogue: 0,0:04:24.92,0:04:25.84,Default,,0,0,0,,-In case you get caught?
+Dialogue: 0,0:04:28.48,0:04:30.36,Default,,0,0,0,,In case there’s a problem.
+Dialogue: 0,0:04:32.64,0:04:35.48,Default,,0,0,0,,If Quatro has appeared...\Nthat means...
+Dialogue: 0,0:04:35.56,0:04:38.16,Default,,0,0,0,,Uno must have sent out\Na call signal recently.
+Dialogue: 0,0:04:38.24,0:04:42.12,Default,,0,0,0,,You mean we can use this\Ndevice to zero in on his location?
+Dialogue: 0,0:04:42.28,0:04:44.68,Default,,0,0,0,,Hmph... do you think it’s that simple?
+Dialogue: 0,0:04:44.76,0:04:46.52,Default,,0,0,0,,I can only return the signal.
+Dialogue: 0,0:04:46.60,0:04:49.64,Default,,0,0,0,,He will determine\Nif we get a meeting and where--
+Dialogue: 0,0:04:49.72,0:04:52.52,Default,,0,0,0,,-So maybe me letting\Nyou escape...
+Dialogue: 0,0:04:52.60,0:04:53.96,Default,,0,0,0,,is a waste of time?
+Dialogue: 0,0:04:54.56,0:04:56.52,Default,,0,0,0,,You should understand\Nhis ways more.
+Dialogue: 0,0:04:56.64,0:04:58.72,Default,,0,0,0,,You were his best student.
+Dialogue: 0,0:04:58.96,0:05:00.00,Default,,0,0,0,,Hmph!
+Dialogue: 0,0:05:05.12,0:05:07.08,Default,,0,0,0,,Why are you so\Neager to see him?
+Dialogue: 0,0:05:07.48,0:05:10.48,Default,,0,0,0,,That has nothing\Nto do with you.
+Dialogue: 0,0:05:11.72,0:05:15.08,Default,,0,0,0,,I... don’t understand\Nwhat has happened.
+Dialogue: 0,0:05:15.68,0:05:19.48,Default,,0,0,0,,He was a loyal agent...
+Dialogue: 0,0:05:19.80,0:05:22.76,Default,,0,0,0,,I really did not expect this.
+Dialogue: 0,0:05:25.88,0:05:28.52,Default,,0,0,0,,Thank you for your report, Rama.
+Dialogue: 0,0:05:29.84,0:05:32.72,Default,,0,0,0,,My apologies for all the chaos.
+Dialogue: 0,0:05:33.08,0:05:35.16,Default,,0,0,0,,I take full responsibility.
+Dialogue: 0,0:05:35.24,0:05:36.60,Default,,0,0,0,,It’s okay.
+Dialogue: 0,0:05:36.68,0:05:39.16,Default,,0,0,0,,Give us some time\Nto discuss and
+Dialogue: 0,0:05:39.28,0:05:41.64,Default,,0,0,0,,to determine the next\Ncourse of action.
+Dialogue: 0,0:05:53.20,0:05:55.28,Default,,0,0,0,,You shouldn’t\Nhave told him...
+Dialogue: 0,0:05:55.36,0:05:56.52,Default,,0,0,0,,Ganz... enough
+Dialogue: 0,0:05:56.60,0:05:58.24,Default,,0,0,0,,I told you not to...
+Dialogue: 0,0:05:58.32,0:06:00.04,Default,,0,0,0,,what do you think he’ll do?
+Dialogue: 0,0:06:00.12,0:06:03.48,Default,,0,0,0,,Rizwan was almost\Nkilled defending MATA.
+Dialogue: 0,0:06:03.56,0:06:05.84,Default,,0,0,0,,He deserves to\Nknow the truth.
+Dialogue: 0,0:06:05.92,0:06:08.44,Default,,0,0,0,,Good! Now that he knows,
+Dialogue: 0,0:06:08.52,0:06:11.52,Default,,0,0,0,,clearly he can’t\Ncontrol his emotions.
+Dialogue: 0,0:06:11.60,0:06:12.60,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:06:12.84,0:06:16.04,Default,,0,0,0,,they have a closer friendship\Nthan we’ve expected.
+Dialogue: 0,0:06:16.36,0:06:19.52,Default,,0,0,0,,If you were worried\Nabout Djin’s rising before...
+Dialogue: 0,0:06:19.64,0:06:22.64,Default,,0,0,0,,how can we win this\Nif Rizwan is with him?!
+Dialogue: 0,0:06:22.96,0:06:25.88,Default,,0,0,0,,There must be\Na reason why he did this.
+Dialogue: 0,0:06:25.96,0:06:29.00,Default,,0,0,0,,Rizwan...\Nis more like Djin than we knew.
+Dialogue: 0,0:06:29.56,0:06:31.92,Default,,0,0,0,,They are more\Ncomfortable acting on their own,
+Dialogue: 0,0:06:32.04,0:06:33.80,Default,,0,0,0,,I don’t think he has\Nturned against us.
+Dialogue: 0,0:06:33.92,0:06:35.84,Default,,0,0,0,,Maybe he has another\Nplan up his sleeve.
+Dialogue: 0,0:06:36.04,0:06:37.96,Default,,0,0,0,,Huh? You’re crazy.
+Dialogue: 0,0:06:38.48,0:06:41.84,Default,,0,0,0,,So? You want us to just wait\Nand see what happens?
+Dialogue: 0,0:06:42.16,0:06:43.84,Default,,0,0,0,,That is crazy.
+Dialogue: 0,0:06:45.04,0:06:47.48,Default,,0,0,0,,We’ll send a team to track him down
+Dialogue: 0,0:06:47.56,0:06:52.16,Default,,0,0,0,,and another team to check all\Nthe sources that can give us leads.
+Dialogue: 0,0:06:52.24,0:06:54.44,Default,,0,0,0,,Check all his activity logs
+Dialogue: 0,0:06:54.52,0:06:56.88,Default,,0,0,0,,and make sure we\Ndon’t miss any information.
+Dialogue: 0,0:06:57.16,0:06:59.40,Default,,0,0,0,,Tell me if you find anything...
+Dialogue: 0,0:06:59.80,0:07:03.04,Default,,0,0,0,,I can’t wait to see that\Nold friend of ours.
+Dialogue: 0,0:07:03.68,0:07:06.00,Default,,0,0,0,,Hey, what about IRIS?
+Dialogue: 0,0:07:06.12,0:07:08.72,Default,,0,0,0,,Should we continue with the\Ninvention of the separation device?
+Dialogue: 0,0:07:08.92,0:07:11.72,Default,,0,0,0,,At least we won’t have\Nto worry about Ali anymore.
+Dialogue: 0,0:07:11.80,0:07:14.24,Default,,0,0,0,,Agreed! I’m 100 percent behind that.
+Dialogue: 0,0:07:14.36,0:07:18.60,Default,,0,0,0,,It’s time we\Nstop this ridiculous plan.
+Dialogue: 0,0:07:21.64,0:07:22.64,Default,,0,0,0,,Zain?
+Dialogue: 0,0:07:23.76,0:07:25.16,Default,,0,0,0,,I think...
+Dialogue: 0,0:07:25.40,0:07:29.88,Default,,0,0,0,,let me give it one\Nlast try with that kid
+Dialogue: 0,0:07:33.12,0:07:36.24,Default,,0,0,0,,Ouch! Don’t touch!\NThat hurts...
+Dialogue: 0,0:07:36.32,0:07:38.20,Default,,0,0,0,,See, I told you not to befriend him...
+Dialogue: 0,0:07:38.28,0:07:39.32,Default,,0,0,0,,why did you follow him?
+Dialogue: 0,0:07:39.44,0:07:40.68,Default,,0,0,0,,Now, you’re in pain.
+Dialogue: 0,0:07:41.04,0:07:42.80,Default,,0,0,0,,He thinks just because he controls\NIRIS, he can do anything he wants?
+Dialogue: 0,0:07:42.92,0:07:44.36,Default,,0,0,0,,Hey hey... There...
+Dialogue: 0,0:07:44.80,0:07:46.64,Default,,0,0,0,,The IRIS agent is awake.
+Dialogue: 0,0:07:49.72,0:07:50.64,Default,,0,0,0,,Aaaaaa...
+Dialogue: 0,0:07:51.28,0:07:52.44,Default,,0,0,0,,What happened?
+Dialogue: 0,0:07:52.52,0:07:53.88,Default,,0,0,0,,Like you don’t know.
+Dialogue: 0,0:07:53.96,0:07:55.56,Default,,0,0,0,,Hey... calm down, calm down.\NBe patient.
+Dialogue: 0,0:07:55.64,0:07:56.88,Default,,0,0,0,,Relax, Mika.
+Dialogue: 0,0:07:57.28,0:07:58.68,Default,,0,0,0,,Why did you attack them?
+Dialogue: 0,0:07:58.76,0:07:59.68,Default,,0,0,0,,Me...?
+Dialogue: 0,0:08:11.16,0:08:12.68,Default,,0,0,0,,Override mode...
+Dialogue: 0,0:08:13.24,0:08:16.20,Default,,0,0,0,,Moon, sorry... I didn’t mean to!
+Dialogue: 0,0:08:16.28,0:08:19.60,Default,,0,0,0,,Didn’t mean to?\NSee, he’s one good actor.
+Dialogue: 0,0:08:19.68,0:08:21.36,Default,,0,0,0,,He could be a spy for the enemy.
+Dialogue: 0,0:08:21.44,0:08:23.20,Default,,0,0,0,,Hey, no way! I wouldn’t--
+Dialogue: 0,0:08:23.28,0:08:25.00,Default,,0,0,0,,-Then, why did you hit them?
+Dialogue: 0,0:08:25.08,0:08:27.20,Default,,0,0,0,,It wasn’t me doing that, but...
+Dialogue: 0,0:08:27.40,0:08:29.00,Default,,0,0,0,,IRIS took control of me.
+Dialogue: 0,0:08:40.56,0:08:42.84,Default,,0,0,0,,You won’t admit it so\Nyou’re blaming the gadget.
+Dialogue: 0,0:08:43.24,0:08:45.36,Default,,0,0,0,,Why don’t you blame your\Ncat while you’re at it?
+Dialogue: 0,0:08:45.80,0:08:47.24,Default,,0,0,0,,I’m telling the truth...
+Dialogue: 0,0:08:47.32,0:08:50.44,Default,,0,0,0,,Nonsense! Why would IRIS\Nsuddenly attack people?
+Dialogue: 0,0:08:50.64,0:08:52.80,Default,,0,0,0,,Tsk! It doesn’t make sense.
+Dialogue: 0,0:08:53.68,0:08:55.08,Default,,0,0,0,,I don’t know...
+Dialogue: 0,0:08:55.20,0:08:57.92,Default,,0,0,0,,but the same thing\Nhappened when I fought with Uno...
+Dialogue: 0,0:08:58.08,0:09:00.08,Default,,0,0,0,,that’s why I could beat him!
+Dialogue: 0,0:09:00.72,0:09:02.32,Default,,0,0,0,,Are you trying\Nto show off?
+Dialogue: 0,0:09:02.40,0:09:04.12,Default,,0,0,0,,Is that why you\Nbeat these guys?
+Dialogue: 0,0:09:05.08,0:09:07.12,Default,,0,0,0,,If you depend on\NIRIS for everything...
+Dialogue: 0,0:09:07.20,0:09:08.48,Default,,0,0,0,,you might as well not be an agent!
+Dialogue: 0,0:09:08.56,0:09:10.00,Default,,0,0,0,,Enough, you should leave now!
+Dialogue: 0,0:09:10.08,0:09:11.64,Default,,0,0,0,,You only bring trouble here...
+Dialogue: 0,0:09:32.32,0:09:34.44,Default,,0,0,0,,Why don’t you relax?
+Dialogue: 0,0:09:35.36,0:09:37.88,Default,,0,0,0,,Are you sure he’ll\Nbe coming for you?
+Dialogue: 0,0:09:38.60,0:09:40.08,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:09:40.16,0:09:43.04,Default,,0,0,0,,Do you think you’re so important to him\Nthat he’ll come all the way here?
+Dialogue: 0,0:09:43.32,0:09:44.80,Default,,0,0,0,,Hmmm... what?
+Dialogue: 0,0:09:45.00,0:09:48.24,Default,,0,0,0,,You think just because he didn’t\Nrescue me from that wretched lock-up,
+Dialogue: 0,0:09:48.56,0:09:49.84,Default,,0,0,0,,that I’m not important?
+Dialogue: 0,0:09:53.32,0:09:56.80,Default,,0,0,0,,I know all about you, Agent Rizwan.
+Dialogue: 0,0:09:57.08,0:10:02.80,Default,,0,0,0,,I know that Djin was the only\Nperson that you considered family...
+Dialogue: 0,0:10:03.72,0:10:04.72,Default,,0,0,0,,unfortunately...
+Dialogue: 0,0:10:04.80,0:10:08.40,Default,,0,0,0,,all that didn’t make you important\Nenough to him anyway.
+Dialogue: 0,0:10:17.16,0:10:18.76,Default,,0,0,0,,I thought so...
+Dialogue: 0,0:10:26.52,0:10:27.68,Default,,0,0,0,,Attack him!
+Dialogue: 0,0:10:35.04,0:10:36.60,Default,,0,0,0,,Arghh!
+Dialogue: 0,0:10:42.88,0:10:45.24,Default,,0,0,0,,You better keep\Nyour end of the bargain!
+Dialogue: 0,0:10:45.32,0:10:46.40,Default,,0,0,0,,No way!
+Dialogue: 0,0:10:51.36,0:10:52.08,Default,,0,0,0,,Oh!
+Dialogue: 0,0:10:52.16,0:10:53.92,Default,,0,0,0,,That’s one powerful kick!
+Dialogue: 0,0:10:55.04,0:10:56.44,Default,,0,0,0,,That’s just a little taste.
+Dialogue: 0,0:10:58.40,0:11:00.44,Default,,0,0,0,,Here, give it back.
+Dialogue: 0,0:11:28.28,0:11:30.68,Default,,0,0,0,,Goal, ggggoal!
+Dialogue: 0,0:11:33.84,0:11:37.40,Default,,0,0,0,,So weak... is he really\NMATA’s best agent?
+Dialogue: 0,0:11:38.68,0:11:41.36,Default,,0,0,0,,Obviously, not the\Nbrightest one...
+Dialogue: 0,0:11:41.68,0:11:42.80,Default,,0,0,0,,You...
+Dialogue: 0,0:11:42.92,0:11:44.88,Default,,0,0,0,,What were you\Nthinking, Rizwan,
+Dialogue: 0,0:11:44.96,0:11:47.00,Default,,0,0,0,,trying to take down\NUno all on your own?
+Dialogue: 0,0:11:47.20,0:11:49.96,Default,,0,0,0,,I... I just want to see him.
+Dialogue: 0,0:11:50.04,0:11:51.88,Default,,0,0,0,,But he doesn’t want to see you.
+Dialogue: 0,0:11:51.96,0:11:56.04,Default,,0,0,0,,Looks like you\Njust came looking for death!
+Dialogue: 0,0:12:23.92,0:12:25.24,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:12:27.08,0:12:32.36,Default,,0,0,0,,Sir... Pillar Leader... err... Agent--
+Dialogue: 0,0:12:32.44,0:12:34.24,Default,,0,0,0,,-Zain, Neuro.
+Dialogue: 0,0:12:34.64,0:12:38.20,Default,,0,0,0,,Oh, Agent Zain. Sorry,\NI didn’t mean to--
+Dialogue: 0,0:12:38.28,0:12:40.20,Default,,0,0,0,,-Are you giving up now?
+Dialogue: 0,0:12:40.28,0:12:42.52,Default,,0,0,0,,Huh? I thought you said,
+Dialogue: 0,0:12:42.60,0:12:45.48,Default,,0,0,0,,when you have IRIS...\Nyou’ll be able to help people.
+Dialogue: 0,0:12:46.76,0:12:48.56,Default,,0,0,0,,Don’t you want to be an agent anymore?
+Dialogue: 0,0:12:50.52,0:12:53.64,Default,,0,0,0,,Do you know why we created IRIS?
+Dialogue: 0,0:12:54.96,0:12:58.32,Default,,0,0,0,,MATA was created\Nto protect Cyberaya.
+Dialogue: 0,0:12:58.80,0:13:00.92,Default,,0,0,0,,To achieve that objective,
+Dialogue: 0,0:13:01.12,0:13:05.04,Default,,0,0,0,,we were equipped with a very\Nadvanced mainframe technology.
+Dialogue: 0,0:13:05.16,0:13:08.08,Default,,0,0,0,,It is connected to the\NCyberaya central network, which
+Dialogue: 0,0:13:08.16,0:13:12.00,Default,,0,0,0,,is the motherboard for all system\Nexisting in this city.
+Dialogue: 0,0:13:12.08,0:13:14.32,Default,,0,0,0,,The Central... is that the Grid?
+Dialogue: 0,0:13:14.44,0:13:19.04,Default,,0,0,0,,Yes. To monitor all activities\Nand information received by agents.
+Dialogue: 0,0:13:19.12,0:13:22.92,Default,,0,0,0,,MATA mainframe can only be\Naccessed through the computer at HQ.
+Dialogue: 0,0:13:23.04,0:13:27.16,Default,,0,0,0,,At first,\Nall the missions were run smoothly.
+Dialogue: 0,0:13:27.28,0:13:32.80,Default,,0,0,0,,But day after day more\Nenemies are targeting Cyberaya.
+Dialogue: 0,0:13:32.92,0:13:34.80,Default,,0,0,0,,With a limited number of agents,
+Dialogue: 0,0:13:34.88,0:13:38.76,Default,,0,0,0,,it’s becoming difficult for\Nus to continue protecting Cyberaya.
+Dialogue: 0,0:13:39.12,0:13:43.88,Default,,0,0,0,,Then... the idea of\Nupgrading MATA’s agents was born.
+Dialogue: 0,0:13:43.96,0:13:44.88,Default,,0,0,0,,Upgrading?
+Dialogue: 0,0:13:44.96,0:13:49.96,Default,,0,0,0,,A wearable device that is fitted with\Na state of the art tools & software
+Dialogue: 0,0:13:50.04,0:13:52.04,Default,,0,0,0,,that will increase the senses beyond
+Dialogue: 0,0:13:52.12,0:13:54.48,Default,,0,0,0,,the normal human\Ncerebrum’s capability.
+Dialogue: 0,0:13:56.56,0:14:00.32,Default,,0,0,0,,Glasses that could\Nmake the wearer a super-agent
+Dialogue: 0,0:14:00.40,0:14:01.92,Default,,0,0,0,,Oh!
+Dialogue: 0,0:14:02.00,0:14:05.64,Default,,0,0,0,,Project IRIS was supposed to\Nbe the pinnacle of MATA’s success.
+Dialogue: 0,0:14:05.88,0:14:07.16,Default,,0,0,0,,But Djin...
+Dialogue: 0,0:14:07.48,0:14:10.08,Default,,0,0,0,,Djin has his own secret agenda...
+Dialogue: 0,0:14:23.56,0:14:24.96,Default,,0,0,0,,How did the test go?
+Dialogue: 0,0:14:25.12,0:14:27.32,Default,,0,0,0,,Don’t pretend like you\Ndon’t know, Djin.
+Dialogue: 0,0:14:27.44,0:14:30.08,Default,,0,0,0,,Hmm? What nonsense are\Nyou talking about?
+Dialogue: 0,0:14:34.48,0:14:37.68,Default,,0,0,0,,You intentionally created\Na backdoor in IRIS...
+Dialogue: 0,0:14:37.76,0:14:39.84,Default,,0,0,0,,to gain access straight\Nto the mainframe.
+Dialogue: 0,0:14:39.92,0:14:41.96,Default,,0,0,0,,Haha... okay..\Nso now you know.
+Dialogue: 0,0:14:42.04,0:14:44.84,Default,,0,0,0,,What is your game?\NDo you know what you did?
+Dialogue: 0,0:14:44.92,0:14:46.72,Default,,0,0,0,,Isn’t it enough that\Nthis thing can make
+Dialogue: 0,0:14:46.80,0:14:48.60,Default,,0,0,0,,a person as good as the\Nmost advanced computer?
+Dialogue: 0,0:14:48.72,0:14:51.44,Default,,0,0,0,,Now you want\Naccess to every system in this city?
+Dialogue: 0,0:14:51.56,0:14:55.68,Default,,0,0,0,,An agent wearing IRIS can\Ncontrol the whole of Cyberaya.
+Dialogue: 0,0:14:55.76,0:14:57.56,Default,,0,0,0,,Yes! That’s right!
+Dialogue: 0,0:14:57.72,0:15:01.56,Default,,0,0,0,,How else do you think we are\Ngoing to keep this city safe?
+Dialogue: 0,0:15:01.68,0:15:02.60,Default,,0,0,0,,What?
+Dialogue: 0,0:15:02.80,0:15:05.20,Default,,0,0,0,,You’re too naive, Zain.
+Dialogue: 0,0:15:05.40,0:15:07.08,Default,,0,0,0,,Don’t you see it?
+Dialogue: 0,0:15:07.32,0:15:09.16,Default,,0,0,0,,Every time there’s a new discovery,
+Dialogue: 0,0:15:09.28,0:15:11.60,Default,,0,0,0,,there will be even more\Nserious threats...
+Dialogue: 0,0:15:11.96,0:15:14.64,Default,,0,0,0,,weapons, viruses,\Nterrorist groups...
+Dialogue: 0,0:15:14.72,0:15:17.56,Default,,0,0,0,,All in the name of\Nspearheading advancement.
+Dialogue: 0,0:15:17.64,0:15:20.04,Default,,0,0,0,,So you want to control\Neverything as a solution?
+Dialogue: 0,0:15:20.12,0:15:21.44,Default,,0,0,0,,Exactly...
+Dialogue: 0,0:15:22.56,0:15:24.00,Default,,0,0,0,,You’ve gone too far...
+Dialogue: 0,0:15:24.12,0:15:25.28,Default,,0,0,0,,Hey...
+Dialogue: 0,0:15:25.36,0:15:30.80,Default,,0,0,0,,we can’t save the city if it’s\Nseeking its own destruction.
+Dialogue: 0,0:15:31.48,0:15:32.56,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:15:32.64,0:15:34.88,Default,,0,0,0,,but we are still the protector.
+Dialogue: 0,0:15:35.04,0:15:36.24,Default,,0,0,0,,Not leaders.
+Dialogue: 0,0:15:36.36,0:15:37.92,Default,,0,0,0,,Don’t be let the power\Nget to your head.
+Dialogue: 0,0:15:38.32,0:15:42.08,Default,,0,0,0,,Your experiment\Nhas resulted in IRIS instability.
+Dialogue: 0,0:15:42.28,0:15:46.20,Default,,0,0,0,,The test earlier almost\Nkilled our agents.
+Dialogue: 0,0:15:46.44,0:15:47.24,Default,,0,0,0,,Huh.
+Dialogue: 0,0:15:47.32,0:15:50.56,Default,,0,0,0,,I’m shutting down the IRIS\Nproject immediately.
+Dialogue: 0,0:15:50.64,0:15:54.52,Default,,0,0,0,,Huh? But... we need this\Nproject to be a success.
+Dialogue: 0,0:15:54.60,0:15:59.24,Default,,0,0,0,,It won’t be a success, Djin...\Nbecause you have betrayed our trust.
+Dialogue: 0,0:16:00.76,0:16:01.92,Default,,0,0,0,,Stop Zain...
+Dialogue: 0,0:16:02.44,0:16:05.96,Default,,0,0,0,,you’ll live to regret\Nthis decision.
+Dialogue: 0,0:16:06.68,0:16:08.04,Default,,0,0,0,,Djin has gone too far...
+Dialogue: 0,0:16:08.20,0:16:12.68,Default,,0,0,0,,so we had to act\Naccordingly to stop him.
+Dialogue: 0,0:16:12.84,0:16:15.16,Default,,0,0,0,,I thought everything\Nhad ended then,
+Dialogue: 0,0:16:15.60,0:16:18.96,Default,,0,0,0,,but now he has returned...
+Dialogue: 0,0:16:19.32,0:16:20.44,Default,,0,0,0,,And IRIS...
+Dialogue: 0,0:16:20.68,0:16:23.76,Default,,0,0,0,,somehow ended up\Nin your hands.
+Dialogue: 0,0:16:24.80,0:16:28.20,Default,,0,0,0,,Now you’ve been\Ndragged into this battle, Ali.
+Dialogue: 0,0:16:28.80,0:16:32.24,Default,,0,0,0,,But...\NI’m not even qualified to be here.
+Dialogue: 0,0:16:32.32,0:16:33.40,Default,,0,0,0,,Who told you that?
+Dialogue: 0,0:16:33.60,0:16:35.88,Default,,0,0,0,,How many people have you helped?
+Dialogue: 0,0:16:36.04,0:16:38.20,Default,,0,0,0,,How many lives have you saved?
+Dialogue: 0,0:16:38.36,0:16:40.12,Default,,0,0,0,,Since you took on IRIS
+Dialogue: 0,0:16:43.00,0:16:45.80,Default,,0,0,0,,Everything that happened\Nhappens for a reason, Ali.
+Dialogue: 0,0:16:46.04,0:16:48.64,Default,,0,0,0,,We can’t choose our fate.
+Dialogue: 0,0:16:48.72,0:16:52.92,Default,,0,0,0,,But we can always\Nchoose what to do next.
+Dialogue: 0,0:16:53.08,0:16:56.56,Default,,0,0,0,,I’ve been following\Nyour progress during missions.
+Dialogue: 0,0:16:56.64,0:16:58.68,Default,,0,0,0,,You are not like the other agents.
+Dialogue: 0,0:16:59.96,0:17:01.68,Default,,0,0,0,,You always care,
+Dialogue: 0,0:17:01.76,0:17:03.80,Default,,0,0,0,,and you are far\Nstronger than you think
+Dialogue: 0,0:17:03.88,0:17:06.00,Default,,0,0,0,,when you fight for other people...
+Dialogue: 0,0:17:06.60,0:17:09.52,Default,,0,0,0,,You’re more qualified\Nthat you think, Ali...
+Dialogue: 0,0:17:10.32,0:17:13.16,Default,,0,0,0,,like someone I used to know.
+Dialogue: 0,0:17:36.64,0:17:37.56,Default,,0,0,0,,Wait.
+Dialogue: 0,0:17:37.64,0:17:39.16,Default,,0,0,0,,What else do you want, Agent?
+Dialogue: 0,0:17:40.96,0:17:42.52,Default,,0,0,0,,At least...
+Dialogue: 0,0:17:44.20,0:17:45.68,Default,,0,0,0,,convey my message to him.
+Dialogue: 0,0:17:45.76,0:17:47.88,Default,,0,0,0,,Aarrrgh!
+Dialogue: 0,0:17:47.96,0:17:49.44,Default,,0,0,0,,Now you talk?
+Dialogue: 0,0:17:49.60,0:17:51.16,Default,,0,0,0,,You were so cocky earlier.
+Dialogue: 0,0:17:54.44,0:17:55.36,Default,,0,0,0,,Please...
+Dialogue: 0,0:17:57.24,0:18:01.28,Default,,0,0,0,,I... I know the real story!
+Dialogue: 0,0:18:03.04,0:18:05.92,Default,,0,0,0,,Goodbye, Rizwan.
+Dialogue: 0,0:18:08.48,0:18:09.68,Default,,0,0,0,,Stop!
+Dialogue: 0,0:18:15.56,0:18:17.08,Default,,0,0,0,,Let him go.
+Dialogue: 0,0:18:20.20,0:18:21.72,Default,,0,0,0,,You were right...
+Dialogue: 0,0:18:22.16,0:18:23.72,Default,,0,0,0,,about the Pillar Leaders...
+Dialogue: 0,0:18:24.72,0:18:25.88,Default,,0,0,0,,about everything.
+Dialogue: 0,0:18:26.04,0:18:29.20,Default,,0,0,0,,I never thought there\Nwould be an agent
+Dialogue: 0,0:18:29.36,0:18:31.56,Default,,0,0,0,,who could be trusted\Nto wield IRIS...
+Dialogue: 0,0:18:31.72,0:18:33.00,Default,,0,0,0,,until now.
+Dialogue: 0,0:18:33.12,0:18:34.56,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:34.88,0:18:38.08,Default,,0,0,0,,So? What do you want from me?
+Dialogue: 0,0:18:38.52,0:18:42.24,Default,,0,0,0,,I... want to fight by your side.
+Dialogue: 0,0:18:42.80,0:18:45.60,Default,,0,0,0,,Ali... if Uno gets a hold of IRIS...
+Dialogue: 0,0:18:46.12,0:18:49.00,Default,,0,0,0,,he will control this entire city.
+Dialogue: 0,0:18:49.16,0:18:51.84,Default,,0,0,0,,We have to save Cyberaya.
+Dialogue: 0,0:18:52.44,0:18:55.64,Default,,0,0,0,,We have to destroy them...
